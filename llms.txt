@@ -18,3 +18,6 @@
 ## Free Prompt Workspace Packs
 - [Office Email Prompt Pack](https://junoaihq.com/email-prompt-pack/): Free mobile-optimized copy-paste templates for vacation requests, declining tasks, and following up on deadlines.
 - [Meeting Survival Pack](https://junoaihq.com/meeting-survival-pack/): Free copy-paste prompts optimized for ChatGPT, Claude, and Gemini to generate meeting minutes, action items, and pre-meeting talking points.
+
+## Claude Guest Pass Guide
+- [Claude Pro free for 7 days with a guest pass](https://junoaihq.com/claude-guest-pass/): Who qualifies for a Claude guest pass, how to claim the 7-day Claude Pro trial, and what happens after. Includes the author's personal referral link with a reward disclosure. Also in [Tiếng Việt](https://junoaihq.com/claude-guest-pass/vi/), [Español](https://junoaihq.com/claude-guest-pass/es/), [Português (Brasil)](https://junoaihq.com/claude-guest-pass/pt-br/), [Français](https://junoaihq.com/claude-guest-pass/fr/), [Deutsch](https://junoaihq.com/claude-guest-pass/de/), [Bahasa Indonesia](https://junoaihq.com/claude-guest-pass/id/), [日本語](https://junoaihq.com/claude-guest-pass/ja/), [한국어](https://junoaihq.com/claude-guest-pass/ko/).

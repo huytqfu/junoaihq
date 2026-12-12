@@ -1,0 +1,631 @@
+{
+  "checked": "2026-12-12",
+  "published": "2026-12-12",
+  "sources": {
+    "terms": "https://www.anthropic.com/legal/guest-pass-terms",
+    "help": "https://support.claude.com/en/articles/13456702-claude-code-claude-cowork-and-claude-design-guest-passes"
+  },
+  "langs": [
+    {
+      "code": "en",
+      "hreflang": "en",
+      "path": "/claude-guest-pass/",
+      "label": "English",
+      "title": "Claude Pro Free for 7 Days With a Guest Pass — The Juno Desk",
+      "desc": "A Claude guest pass gives new users a 7-day free trial of Claude Pro, including Claude Code, Cowork and Claude Design. Who qualifies, how to claim it, and what happens after.",
+      "kicker": "Free trial guide",
+      "h1": "Try Claude Pro free for 7 days with a guest pass",
+      "lead": "A Claude guest pass gives someone who has never paid for Claude, or had a Claude free trial, 7 days of Claude Pro for free. You enter payment details at sign-up but aren't charged during the trial. If you keep using Claude after day 7, it becomes a paid Pro plan unless you cancel first. My link below shares one of my passes.",
+      "disclosure": "Disclosure: this is my personal Claude referral link. I may receive a reward from Anthropic if you subscribe. The Juno Desk is not affiliated with or endorsed by Anthropic.",
+      "cta": "Claim the 7-day guest pass",
+      "link_label": "Guest pass link:",
+      "cta_note": "Passes are limited and go first come, first served. If the link says none are left, they've all been used.",
+      "h_get": "What the guest pass includes",
+      "get": "Seven days of the Claude Pro plan, which Anthropic says includes Claude Code, Cowork and Claude Design, with a guided setup.",
+      "h_who": "Who can use it",
+      "who": [
+        "You have never had a paid subscription to, or a free trial of, any Claude product, including through Team or Enterprise.",
+        "One pass per person and per account.",
+        "Passes can expire or be withdrawn by Anthropic."
+      ],
+      "h_steps": "How to claim it",
+      "steps": [
+        "Open the guest pass link on this page.",
+        "Sign in to Claude or create an account.",
+        "Start the Pro trial and enter your payment details. You are not charged during the 7 days.",
+        "Use Claude, Claude Code, Cowork and Claude Design during the trial.",
+        "If you don't want to keep Pro, cancel before the trial ends."
+      ],
+      "h_after": "What happens after 7 days",
+      "after": "The trial turns into a paid Claude Pro subscription at Anthropic's standard price at that time, unless you cancel before it ends. If you pick a plan without a trial, you pay the standard price and the pass is still used up.",
+      "h_faq": "Frequently asked questions",
+      "faq": [
+        [
+          "Is the Claude guest pass really free?",
+          "Yes, for 7 days. You aren't charged during the trial. After that it becomes paid Claude Pro unless you cancel before the trial ends."
+        ],
+        [
+          "Do I need a credit card for the Claude Pro free trial?",
+          "Yes. Anthropic asks recipients to enter payment details at sign-up, even though nothing is charged during the trial."
+        ],
+        [
+          "I had Claude Pro before. Can I still use a guest pass?",
+          "No. Guest passes are for people who have never had a paid subscription to, or a free trial of, any Claude product, including through Team or Enterprise."
+        ],
+        [
+          "The link says there are no passes left. What now?",
+          "Each referrer has a limited number of passes, redeemed first come, first served. Once they are used or expire, the link stops working. You can ask someone you know with Claude Pro or Max for theirs."
+        ],
+        [
+          "Is this an official Anthropic page?",
+          "No. It's a guide by The Juno Desk with my personal referral link. The rules come from Anthropic's Guest Pass Terms and Help Center, linked below."
+        ],
+        [
+          "What do you get if I subscribe?",
+          "Anthropic may give me a reward, such as Claude usage credit, if you become a paid subscriber. I get nothing if you only start the trial or cancel before it ends."
+        ]
+      ],
+      "h_sources": "Sources",
+      "src_terms": "Anthropic: Guest Pass Terms",
+      "src_help": "Claude Help Center: Claude Code, Claude Cowork and Claude Design guest passes",
+      "checked_label": "Checked against Anthropic's pages on",
+      "date_fmt": "12 December 2026",
+      "byline": "The Juno Desk · 3 min read",
+      "langs_label": "Read in",
+      "home": "Home",
+      "crumb": "Claude guest pass"
+    },
+    {
+      "code": "vi",
+      "hreflang": "vi",
+      "path": "/claude-guest-pass/vi/",
+      "label": "Tiếng Việt",
+      "title": "Dùng thử Claude Pro miễn phí 7 ngày bằng Guest Pass — The Juno Desk",
+      "desc": "Guest Pass của Claude cho người mới 7 ngày dùng thử Claude Pro miễn phí, gồm Claude Code, Cowork và Claude Design. Ai dùng được, cách nhận và chuyện gì xảy ra sau 7 ngày.",
+      "kicker": "Hướng dẫn dùng thử",
+      "h1": "Dùng thử Claude Pro miễn phí 7 ngày bằng Guest Pass",
+      "lead": "Guest Pass của Claude cho người chưa từng trả phí hay dùng thử Claude được dùng gói Claude Pro miễn phí 7 ngày. Lúc đăng ký bạn phải nhập thông tin thanh toán nhưng không bị trừ tiền trong thời gian dùng thử. Nếu tiếp tục dùng sau ngày thứ 7, gói tự chuyển sang Pro trả phí, trừ khi bạn huỷ trước. Link bên dưới là một pass từ tài khoản của tôi.",
+      "disclosure": "Công khai: đây là link giới thiệu Claude cá nhân của tôi. Tôi có thể nhận thưởng từ Anthropic nếu bạn đăng ký gói trả phí. The Juno Desk không liên kết với Anthropic và không được Anthropic bảo trợ.",
+      "cta": "Nhận Guest Pass 7 ngày",
+      "link_label": "Link Guest Pass:",
+      "cta_note": "Số pass có hạn, ai bấm trước dùng trước. Link báo hết pass nghĩa là đã có người dùng hết.",
+      "h_get": "Guest Pass gồm những gì",
+      "get": "7 ngày dùng gói Claude Pro. Theo Anthropic, gói này có Claude Code, Cowork và Claude Design, kèm hướng dẫn cài đặt.",
+      "h_who": "Ai dùng được",
+      "who": [
+        "Bạn chưa từng có gói trả phí hay bản dùng thử của bất kỳ sản phẩm Claude nào, kể cả qua Team hoặc Enterprise.",
+        "Mỗi người và mỗi tài khoản chỉ dùng một pass.",
+        "Anthropic có thể cho pass hết hạn hoặc thu hồi."
+      ],
+      "h_steps": "Cách nhận",
+      "steps": [
+        "Mở link Guest Pass trên trang này.",
+        "Đăng nhập Claude hoặc tạo tài khoản.",
+        "Bắt đầu dùng thử Pro và nhập thông tin thanh toán. Bạn không bị trừ tiền trong 7 ngày.",
+        "Dùng Claude, Claude Code, Cowork và Claude Design trong thời gian dùng thử.",
+        "Không muốn giữ Pro thì huỷ trước khi hết hạn dùng thử."
+      ],
+      "h_after": "Sau 7 ngày thì sao",
+      "after": "Bản dùng thử tự chuyển thành gói Claude Pro trả phí theo giá chuẩn của Anthropic lúc đó, trừ khi bạn huỷ trước khi hết hạn. Nếu bạn chọn gói không có dùng thử, bạn trả giá chuẩn và pass vẫn bị tính là đã dùng.",
+      "h_faq": "Câu hỏi thường gặp",
+      "faq": [
+        [
+          "Guest Pass Claude có miễn phí thật không?",
+          "Miễn phí trong 7 ngày, không bị trừ tiền lúc dùng thử. Sau đó gói tự chuyển sang Claude Pro trả phí nếu bạn không huỷ trước khi hết hạn."
+        ],
+        [
+          "Dùng thử Claude Pro có cần thẻ không?",
+          "Có. Anthropic yêu cầu người nhận nhập thông tin thanh toán khi đăng ký, dù không trừ tiền trong thời gian dùng thử."
+        ],
+        [
+          "Tôi từng dùng Claude Pro rồi, có nhận được nữa không?",
+          "Không. Guest Pass chỉ dành cho người chưa từng có gói trả phí hay bản dùng thử của bất kỳ sản phẩm Claude nào, kể cả qua Team hoặc Enterprise."
+        ],
+        [
+          "Link báo hết pass thì làm sao?",
+          "Mỗi người giới thiệu chỉ có số pass giới hạn, ai dùng trước được trước. Khi pass đã dùng hết hoặc hết hạn, link không còn tác dụng. Bạn có thể xin link của người quen đang dùng Claude Pro hoặc Max."
+        ],
+        [
+          "Đây có phải trang chính thức của Anthropic không?",
+          "Không. Đây là bài hướng dẫn của The Juno Desk kèm link giới thiệu cá nhân của tôi. Luật lấy từ Điều khoản Guest Pass và Trung tâm trợ giúp của Anthropic, có link bên dưới."
+        ],
+        [
+          "Bạn được gì khi tôi đăng ký?",
+          "Anthropic có thể thưởng cho tôi, ví dụ credit dùng Claude, khi bạn thành người dùng trả phí. Bạn chỉ bắt đầu dùng thử hoặc huỷ trước khi hết hạn thì tôi không nhận gì."
+        ]
+      ],
+      "h_sources": "Nguồn",
+      "src_terms": "Anthropic: Điều khoản Guest Pass (tiếng Anh)",
+      "src_help": "Trung tâm trợ giúp Claude: Guest Pass cho Claude Code, Cowork và Claude Design (tiếng Anh)",
+      "checked_label": "Đối chiếu với trang của Anthropic ngày",
+      "date_fmt": "12/12/2026",
+      "byline": "The Juno Desk · đọc 3 phút",
+      "langs_label": "Đọc bằng",
+      "home": "Trang chủ",
+      "crumb": "Guest Pass Claude"
+    },
+    {
+      "code": "es",
+      "hreflang": "es",
+      "path": "/claude-guest-pass/es/",
+      "label": "Español",
+      "title": "Claude Pro gratis 7 días con un pase de invitado — The Juno Desk",
+      "desc": "Un pase de invitado (guest pass) de Claude da 7 días de prueba gratis de Claude Pro, con Claude Code, Cowork y Claude Design. Quién puede usarlo, cómo canjearlo y qué pasa después.",
+      "kicker": "Guía de prueba gratis",
+      "h1": "Prueba Claude Pro gratis 7 días con un pase de invitado",
+      "lead": "Un pase de invitado (guest pass) de Claude da 7 días gratis de Claude Pro a quien nunca ha pagado Claude ni ha tenido una prueba gratuita. Al registrarte introduces tus datos de pago, pero no se te cobra durante la prueba. Si sigues usando Claude después del día 7, pasa a ser un plan Pro de pago, salvo que canceles antes. Mi enlace de abajo comparte uno de mis pases.",
+      "disclosure": "Aviso: este es mi enlace de referido personal de Claude. Puedo recibir una recompensa de Anthropic si te suscribes. The Juno Desk no está afiliado a Anthropic ni cuenta con su respaldo.",
+      "cta": "Canjear el pase de 7 días",
+      "link_label": "Enlace del pase:",
+      "cta_note": "Los pases son limitados y se canjean por orden de llegada. Si el enlace dice que no quedan, ya se han usado todos.",
+      "h_get": "Qué incluye el pase",
+      "get": "Siete días del plan Claude Pro, que según Anthropic incluye Claude Code, Cowork y Claude Design, con una configuración guiada.",
+      "h_who": "Quién puede usarlo",
+      "who": [
+        "Nunca has tenido una suscripción de pago ni una prueba gratuita de ningún producto Claude, tampoco a través de Team o Enterprise.",
+        "Un pase por persona y por cuenta.",
+        "Anthropic puede hacer que los pases caduquen o retirarlos."
+      ],
+      "h_steps": "Cómo canjearlo",
+      "steps": [
+        "Abre el enlace del pase en esta página.",
+        "Inicia sesión en Claude o crea una cuenta.",
+        "Empieza la prueba de Pro e introduce tus datos de pago. No se te cobra durante los 7 días.",
+        "Usa Claude, Claude Code, Cowork y Claude Design durante la prueba.",
+        "Si no quieres quedarte con Pro, cancela antes de que termine la prueba."
+      ],
+      "h_after": "Qué pasa después de 7 días",
+      "after": "La prueba se convierte en una suscripción de pago a Claude Pro al precio estándar de Anthropic en ese momento, salvo que canceles antes de que termine. Si eliges un plan sin prueba, pagas el precio estándar y el pase se consume igualmente.",
+      "h_faq": "Preguntas frecuentes",
+      "faq": [
+        [
+          "¿El pase de invitado de Claude es gratis de verdad?",
+          "Sí, durante 7 días. No se te cobra durante la prueba. Después pasa a Claude Pro de pago, salvo que canceles antes de que termine."
+        ],
+        [
+          "¿Necesito tarjeta para la prueba gratis de Claude Pro?",
+          "Sí. Anthropic pide los datos de pago al registrarte, aunque no cobra nada durante la prueba."
+        ],
+        [
+          "Ya tuve Claude Pro antes. ¿Puedo usar un pase?",
+          "No. Los pases son para quien nunca ha tenido una suscripción de pago ni una prueba gratuita de ningún producto Claude, tampoco a través de Team o Enterprise."
+        ],
+        [
+          "El enlace dice que no quedan pases. ¿Qué hago?",
+          "Cada persona tiene un número limitado de pases, que se canjean por orden de llegada. Cuando se agotan o caducan, el enlace deja de funcionar. Puedes pedirle el suyo a algún conocido con Claude Pro o Max."
+        ],
+        [
+          "¿Es una página oficial de Anthropic?",
+          "No. Es una guía de The Juno Desk con mi enlace de referido personal. Las reglas vienen de los Términos de Guest Pass y del Centro de ayuda de Anthropic, enlazados abajo."
+        ],
+        [
+          "¿Qué ganas tú si me suscribo?",
+          "Anthropic puede darme una recompensa, como crédito de uso de Claude, si pasas a ser suscriptor de pago. No gano nada si solo empiezas la prueba o cancelas antes de que termine."
+        ]
+      ],
+      "h_sources": "Fuentes",
+      "src_terms": "Anthropic: Términos de Guest Pass (en inglés)",
+      "src_help": "Centro de ayuda de Claude: pases de invitado de Claude Code, Cowork y Claude Design (en inglés)",
+      "checked_label": "Comprobado con las páginas de Anthropic el",
+      "date_fmt": "12 de diciembre de 2026",
+      "byline": "The Juno Desk · 3 min de lectura",
+      "langs_label": "Leer en",
+      "home": "Inicio",
+      "crumb": "Pase de invitado de Claude"
+    },
+    {
+      "code": "pt-br",
+      "hreflang": "pt-BR",
+      "path": "/claude-guest-pass/pt-br/",
+      "label": "Português (Brasil)",
+      "title": "Claude Pro grátis por 7 dias com um passe de convidado — The Juno Desk",
+      "desc": "Um passe de convidado (guest pass) do Claude dá 7 dias de teste grátis do Claude Pro, com Claude Code, Cowork e Claude Design. Quem pode usar, como resgatar e o que acontece depois.",
+      "kicker": "Guia de teste grátis",
+      "h1": "Teste o Claude Pro grátis por 7 dias com um passe de convidado",
+      "lead": "Um passe de convidado (guest pass) do Claude dá 7 dias grátis de Claude Pro para quem nunca pagou pelo Claude nem fez um teste grátis. No cadastro você informa os dados de pagamento, mas não é cobrado durante o teste. Se continuar usando o Claude depois do 7º dia, ele vira um plano Pro pago, a menos que você cancele antes. O link abaixo compartilha um dos meus passes.",
+      "disclosure": "Aviso: este é o meu link de indicação pessoal do Claude. Posso receber uma recompensa da Anthropic se você assinar. O The Juno Desk não é afiliado à Anthropic nem endossado por ela.",
+      "cta": "Resgatar o passe de 7 dias",
+      "link_label": "Link do passe:",
+      "cta_note": "Os passes são limitados e valem por ordem de chegada. Se o link disser que acabaram, todos já foram usados.",
+      "h_get": "O que o passe inclui",
+      "get": "Sete dias do plano Claude Pro, que segundo a Anthropic inclui Claude Code, Cowork e Claude Design, com configuração guiada.",
+      "h_who": "Quem pode usar",
+      "who": [
+        "Você nunca teve uma assinatura paga nem um teste grátis de nenhum produto Claude, nem pelo Team ou Enterprise.",
+        "Um passe por pessoa e por conta.",
+        "A Anthropic pode fazer os passes expirarem ou retirá-los."
+      ],
+      "h_steps": "Como resgatar",
+      "steps": [
+        "Abra o link do passe nesta página.",
+        "Entre no Claude ou crie uma conta.",
+        "Comece o teste do Pro e informe os dados de pagamento. Você não é cobrado durante os 7 dias.",
+        "Use o Claude, o Claude Code, o Cowork e o Claude Design durante o teste.",
+        "Se não quiser ficar com o Pro, cancele antes do fim do teste."
+      ],
+      "h_after": "O que acontece depois de 7 dias",
+      "after": "O teste vira uma assinatura paga do Claude Pro pelo preço padrão da Anthropic na época, a menos que você cancele antes do fim. Se escolher um plano sem teste, você paga o preço padrão e o passe é usado do mesmo jeito.",
+      "h_faq": "Perguntas frequentes",
+      "faq": [
+        [
+          "O passe de convidado do Claude é grátis mesmo?",
+          "Sim, por 7 dias. Você não é cobrado durante o teste. Depois ele vira Claude Pro pago, a menos que você cancele antes do fim."
+        ],
+        [
+          "Preciso de cartão para o teste grátis do Claude Pro?",
+          "Sim. A Anthropic pede os dados de pagamento no cadastro, mesmo sem cobrar nada durante o teste."
+        ],
+        [
+          "Já tive Claude Pro antes. Posso usar um passe?",
+          "Não. Os passes são para quem nunca teve uma assinatura paga nem um teste grátis de nenhum produto Claude, nem pelo Team ou Enterprise."
+        ],
+        [
+          "O link diz que não há mais passes. E agora?",
+          "Cada pessoa tem um número limitado de passes, resgatados por ordem de chegada. Quando acabam ou expiram, o link para de funcionar. Você pode pedir o link de algum conhecido que assina Claude Pro ou Max."
+        ],
+        [
+          "Esta é uma página oficial da Anthropic?",
+          "Não. É um guia do The Juno Desk com o meu link de indicação pessoal. As regras vêm dos Termos do Guest Pass e da Central de Ajuda da Anthropic, com links abaixo."
+        ],
+        [
+          "O que você ganha se eu assinar?",
+          "A Anthropic pode me dar uma recompensa, como crédito de uso do Claude, se você virar assinante pago. Não ganho nada se você só começar o teste ou cancelar antes do fim."
+        ]
+      ],
+      "h_sources": "Fontes",
+      "src_terms": "Anthropic: Termos do Guest Pass (em inglês)",
+      "src_help": "Central de Ajuda do Claude: passes de convidado do Claude Code, Cowork e Claude Design (em inglês)",
+      "checked_label": "Conferido com as páginas da Anthropic em",
+      "date_fmt": "12 de dezembro de 2026",
+      "byline": "The Juno Desk · 3 min de leitura",
+      "langs_label": "Ler em",
+      "home": "Início",
+      "crumb": "Passe de convidado do Claude"
+    },
+    {
+      "code": "fr",
+      "hreflang": "fr",
+      "path": "/claude-guest-pass/fr/",
+      "label": "Français",
+      "title": "Claude Pro gratuit pendant 7 jours avec un pass invité — The Juno Desk",
+      "desc": "Un pass invité (guest pass) Claude donne 7 jours d'essai gratuit de Claude Pro, avec Claude Code, Cowork et Claude Design. Qui peut l'utiliser, comment l'activer et ce qui se passe ensuite.",
+      "kicker": "Guide de l'essai gratuit",
+      "h1": "Essayez Claude Pro gratuitement pendant 7 jours avec un pass invité",
+      "lead": "Un pass invité (guest pass) Claude offre 7 jours gratuits de Claude Pro à toute personne qui n'a jamais payé Claude ni bénéficié d'un essai gratuit. À l'inscription, vous saisissez vos informations de paiement, mais rien n'est débité pendant l'essai. Si vous continuez à utiliser Claude après le 7e jour, l'essai devient un abonnement Pro payant, sauf si vous l'annulez avant. Mon lien ci-dessous partage l'un de mes pass.",
+      "disclosure": "Transparence : ceci est mon lien de parrainage Claude personnel. Je peux recevoir une récompense d'Anthropic si vous vous abonnez. The Juno Desk n'est ni affilié à Anthropic ni approuvé par Anthropic.",
+      "cta": "Activer le pass de 7 jours",
+      "link_label": "Lien du pass :",
+      "cta_note": "Les pass sont limités et attribués dans l'ordre d'arrivée. Si le lien indique qu'il n'en reste plus, ils ont tous été utilisés.",
+      "h_get": "Ce que comprend le pass",
+      "get": "Sept jours de l'offre Claude Pro, qui selon Anthropic inclut Claude Code, Cowork et Claude Design, avec une installation guidée.",
+      "h_who": "Qui peut l'utiliser",
+      "who": [
+        "Vous n'avez jamais eu d'abonnement payant ni d'essai gratuit d'un produit Claude, y compris via Team ou Enterprise.",
+        "Un pass par personne et par compte.",
+        "Anthropic peut faire expirer ou retirer les pass."
+      ],
+      "h_steps": "Comment l'activer",
+      "steps": [
+        "Ouvrez le lien du pass sur cette page.",
+        "Connectez-vous à Claude ou créez un compte.",
+        "Lancez l'essai Pro et saisissez vos informations de paiement. Rien n'est débité pendant les 7 jours.",
+        "Utilisez Claude, Claude Code, Cowork et Claude Design pendant l'essai.",
+        "Si vous ne voulez pas garder Pro, annulez avant la fin de l'essai."
+      ],
+      "h_after": "Que se passe-t-il après 7 jours ?",
+      "after": "L'essai devient un abonnement Claude Pro payant au tarif standard d'Anthropic en vigueur à ce moment-là, sauf si vous l'annulez avant la fin. Si vous choisissez une offre sans essai, vous payez le tarif standard et le pass est quand même consommé.",
+      "h_faq": "Questions fréquentes",
+      "faq": [
+        [
+          "Le pass invité Claude est-il vraiment gratuit ?",
+          "Oui, pendant 7 jours. Rien n'est débité pendant l'essai. Ensuite, il devient un abonnement Claude Pro payant, sauf si vous annulez avant la fin."
+        ],
+        [
+          "Faut-il une carte bancaire pour l'essai gratuit de Claude Pro ?",
+          "Oui. Anthropic demande vos informations de paiement à l'inscription, même si rien n'est débité pendant l'essai."
+        ],
+        [
+          "J'ai déjà eu Claude Pro. Puis-je utiliser un pass ?",
+          "Non. Les pass sont réservés aux personnes qui n'ont jamais eu d'abonnement payant ni d'essai gratuit d'un produit Claude, y compris via Team ou Enterprise."
+        ],
+        [
+          "Le lien indique qu'il ne reste plus de pass. Que faire ?",
+          "Chaque parrain dispose d'un nombre limité de pass, attribués dans l'ordre d'arrivée. Une fois utilisés ou expirés, le lien ne fonctionne plus. Vous pouvez demander le sien à une personne de votre entourage abonnée à Claude Pro ou Max."
+        ],
+        [
+          "Est-ce une page officielle d'Anthropic ?",
+          "Non. C'est un guide de The Juno Desk avec mon lien de parrainage personnel. Les règles proviennent des conditions du Guest Pass et du centre d'aide d'Anthropic, liés ci-dessous."
+        ],
+        [
+          "Que gagnez-vous si je m'abonne ?",
+          "Anthropic peut m'accorder une récompense, par exemple un crédit d'utilisation de Claude, si vous devenez abonné payant. Je ne gagne rien si vous démarrez seulement l'essai ou l'annulez avant la fin."
+        ]
+      ],
+      "h_sources": "Sources",
+      "src_terms": "Anthropic : conditions du Guest Pass (en anglais)",
+      "src_help": "Centre d'aide Claude : pass invités Claude Code, Cowork et Claude Design (en anglais)",
+      "checked_label": "Vérifié sur les pages d'Anthropic le",
+      "date_fmt": "12 décembre 2026",
+      "byline": "The Juno Desk · 3 min de lecture",
+      "langs_label": "Lire en",
+      "home": "Accueil",
+      "crumb": "Pass invité Claude"
+    },
+    {
+      "code": "de",
+      "hreflang": "de",
+      "path": "/claude-guest-pass/de/",
+      "label": "Deutsch",
+      "title": "Claude Pro 7 Tage kostenlos mit einem Gastpass — The Juno Desk",
+      "desc": "Ein Claude-Gastpass (Guest Pass) gibt Neukunden 7 Tage Claude Pro kostenlos, inklusive Claude Code, Cowork und Claude Design. Wer ihn nutzen kann, wie man ihn einlöst und was danach passiert.",
+      "kicker": "Ratgeber Testphase",
+      "h1": "Claude Pro 7 Tage kostenlos testen mit einem Gastpass",
+      "lead": "Ein Claude-Gastpass (Guest Pass) gibt allen, die noch nie für Claude bezahlt oder eine Claude-Testphase hatten, 7 Tage Claude Pro kostenlos. Bei der Anmeldung gibst du deine Zahlungsdaten an, während der Testphase wird aber nichts abgebucht. Nutzt du Claude nach Tag 7 weiter, wird daraus ein kostenpflichtiges Pro-Abo, außer du kündigst vorher. Mein Link unten teilt einen meiner Pässe.",
+      "disclosure": "Hinweis: Das ist mein persönlicher Claude-Empfehlungslink. Ich kann von Anthropic eine Belohnung erhalten, wenn du ein Abo abschließt. The Juno Desk ist weder mit Anthropic verbunden noch von Anthropic unterstützt.",
+      "cta": "7-Tage-Gastpass einlösen",
+      "link_label": "Gastpass-Link:",
+      "cta_note": "Die Pässe sind begrenzt und werden nach dem Prinzip „wer zuerst kommt“ vergeben. Meldet der Link, dass keine mehr übrig sind, wurden alle verbraucht.",
+      "h_get": "Was der Gastpass enthält",
+      "get": "Sieben Tage Claude Pro. Laut Anthropic gehören Claude Code, Cowork und Claude Design dazu, mit geführter Einrichtung.",
+      "h_who": "Wer ihn nutzen kann",
+      "who": [
+        "Du hattest noch nie ein kostenpflichtiges Abo oder eine kostenlose Testphase eines Claude-Produkts, auch nicht über Team oder Enterprise.",
+        "Ein Pass pro Person und pro Konto.",
+        "Anthropic kann Pässe ablaufen lassen oder zurückziehen."
+      ],
+      "h_steps": "So löst du ihn ein",
+      "steps": [
+        "Öffne den Gastpass-Link auf dieser Seite.",
+        "Melde dich bei Claude an oder erstelle ein Konto.",
+        "Starte die Pro-Testphase und gib deine Zahlungsdaten ein. In den 7 Tagen wird nichts abgebucht.",
+        "Nutze Claude, Claude Code, Cowork und Claude Design während der Testphase.",
+        "Willst du Pro nicht behalten, kündige vor Ende der Testphase."
+      ],
+      "h_after": "Was nach 7 Tagen passiert",
+      "after": "Die Testphase wird zu einem kostenpflichtigen Claude-Pro-Abo zum dann gültigen Standardpreis von Anthropic, außer du kündigst vor dem Ende. Wählst du einen Tarif ohne Testphase, zahlst du den Standardpreis, und der Pass ist trotzdem verbraucht.",
+      "h_faq": "Häufige Fragen",
+      "faq": [
+        [
+          "Ist der Claude-Gastpass wirklich kostenlos?",
+          "Ja, für 7 Tage. Während der Testphase wird nichts abgebucht. Danach wird daraus ein kostenpflichtiges Claude-Pro-Abo, außer du kündigst vor dem Ende."
+        ],
+        [
+          "Brauche ich eine Kreditkarte für die kostenlose Claude-Pro-Testphase?",
+          "Ja. Anthropic verlangt bei der Anmeldung Zahlungsdaten, auch wenn während der Testphase nichts abgebucht wird."
+        ],
+        [
+          "Ich hatte schon einmal Claude Pro. Kann ich trotzdem einen Gastpass nutzen?",
+          "Nein. Gastpässe sind für Personen, die noch nie ein kostenpflichtiges Abo oder eine Testphase eines Claude-Produkts hatten, auch nicht über Team oder Enterprise."
+        ],
+        [
+          "Der Link sagt, es sind keine Pässe mehr übrig. Was nun?",
+          "Jede Person hat nur eine begrenzte Zahl an Pässen, die nach dem Prinzip „wer zuerst kommt“ vergeben werden. Sind sie verbraucht oder abgelaufen, funktioniert der Link nicht mehr. Du kannst jemanden aus deinem Umfeld mit Claude Pro oder Max nach seinem Link fragen."
+        ],
+        [
+          "Ist das eine offizielle Seite von Anthropic?",
+          "Nein. Das ist ein Ratgeber von The Juno Desk mit meinem persönlichen Empfehlungslink. Die Regeln stammen aus den Guest-Pass-Bedingungen und dem Hilfe-Center von Anthropic, unten verlinkt."
+        ],
+        [
+          "Was bekommst du, wenn ich ein Abo abschließe?",
+          "Anthropic kann mir eine Belohnung geben, etwa Nutzungsguthaben für Claude, wenn du zahlender Abonnent wirst. Startest du nur die Testphase oder kündigst vor dem Ende, bekomme ich nichts."
+        ]
+      ],
+      "h_sources": "Quellen",
+      "src_terms": "Anthropic: Guest-Pass-Bedingungen (Englisch)",
+      "src_help": "Claude-Hilfe-Center: Gastpässe für Claude Code, Cowork und Claude Design (Englisch)",
+      "checked_label": "Abgeglichen mit den Seiten von Anthropic am",
+      "date_fmt": "12. Dezember 2026",
+      "byline": "The Juno Desk · 3 Min. Lesezeit",
+      "langs_label": "Lesen auf",
+      "home": "Startseite",
+      "crumb": "Claude-Gastpass"
+    },
+    {
+      "code": "id",
+      "hreflang": "id",
+      "path": "/claude-guest-pass/id/",
+      "label": "Bahasa Indonesia",
+      "title": "Claude Pro Gratis 7 Hari dengan Guest Pass — The Juno Desk",
+      "desc": "Guest pass Claude memberi pengguna baru uji coba gratis Claude Pro 7 hari, termasuk Claude Code, Cowork, dan Claude Design. Siapa yang bisa memakai, cara klaim, dan apa yang terjadi sesudahnya.",
+      "kicker": "Panduan uji coba gratis",
+      "h1": "Coba Claude Pro gratis 7 hari dengan guest pass",
+      "lead": "Guest pass Claude memberi 7 hari Claude Pro gratis kepada siapa saja yang belum pernah membayar Claude atau mencoba uji coba gratis Claude. Saat mendaftar kamu memasukkan data pembayaran, tetapi tidak ditagih selama uji coba. Jika kamu tetap memakai Claude setelah hari ke-7, langganan berubah menjadi Pro berbayar, kecuali kamu membatalkannya lebih dulu. Link di bawah membagikan salah satu pass milik saya.",
+      "disclosure": "Pengungkapan: ini link referral Claude pribadi saya. Saya bisa mendapat hadiah dari Anthropic jika kamu berlangganan. The Juno Desk tidak berafiliasi dengan Anthropic dan tidak didukung oleh Anthropic.",
+      "cta": "Klaim guest pass 7 hari",
+      "link_label": "Link guest pass:",
+      "cta_note": "Jumlah pass terbatas, siapa cepat dia dapat. Jika link menyebut pass sudah habis, semuanya sudah terpakai.",
+      "h_get": "Isi guest pass",
+      "get": "Tujuh hari paket Claude Pro. Menurut Anthropic, paket ini mencakup Claude Code, Cowork, dan Claude Design, dengan panduan instalasi.",
+      "h_who": "Siapa yang bisa memakai",
+      "who": [
+        "Kamu belum pernah punya langganan berbayar atau uji coba gratis produk Claude apa pun, termasuk lewat Team atau Enterprise.",
+        "Satu pass per orang dan per akun.",
+        "Anthropic bisa membuat pass kedaluwarsa atau menariknya."
+      ],
+      "h_steps": "Cara klaim",
+      "steps": [
+        "Buka link guest pass di halaman ini.",
+        "Masuk ke Claude atau buat akun.",
+        "Mulai uji coba Pro dan masukkan data pembayaran. Kamu tidak ditagih selama 7 hari.",
+        "Pakai Claude, Claude Code, Cowork, dan Claude Design selama uji coba.",
+        "Jika tidak ingin melanjutkan Pro, batalkan sebelum uji coba berakhir."
+      ],
+      "h_after": "Apa yang terjadi setelah 7 hari",
+      "after": "Uji coba berubah menjadi langganan Claude Pro berbayar dengan harga standar Anthropic saat itu, kecuali kamu membatalkan sebelum berakhir. Jika kamu memilih paket tanpa uji coba, kamu membayar harga standar dan pass tetap terpakai.",
+      "h_faq": "Pertanyaan yang sering diajukan",
+      "faq": [
+        [
+          "Apakah guest pass Claude benar-benar gratis?",
+          "Ya, selama 7 hari. Kamu tidak ditagih selama uji coba. Setelah itu langganan menjadi Claude Pro berbayar, kecuali kamu membatalkan sebelum berakhir."
+        ],
+        [
+          "Apakah uji coba gratis Claude Pro perlu kartu kredit?",
+          "Ya. Anthropic meminta data pembayaran saat mendaftar, meski tidak ada tagihan selama uji coba."
+        ],
+        [
+          "Saya pernah pakai Claude Pro. Apakah masih bisa memakai guest pass?",
+          "Tidak. Guest pass hanya untuk orang yang belum pernah punya langganan berbayar atau uji coba gratis produk Claude apa pun, termasuk lewat Team atau Enterprise."
+        ],
+        [
+          "Link bilang pass sudah habis. Lalu bagaimana?",
+          "Setiap orang hanya punya pass dalam jumlah terbatas, siapa cepat dia dapat. Jika sudah terpakai atau kedaluwarsa, link tidak berfungsi lagi. Kamu bisa meminta link dari kenalan yang berlangganan Claude Pro atau Max."
+        ],
+        [
+          "Apakah ini halaman resmi Anthropic?",
+          "Bukan. Ini panduan dari The Juno Desk dengan link referral pribadi saya. Aturannya diambil dari Ketentuan Guest Pass dan Pusat Bantuan Anthropic, tautannya ada di bawah."
+        ],
+        [
+          "Apa yang kamu dapat kalau saya berlangganan?",
+          "Anthropic bisa memberi saya hadiah, misalnya kredit pemakaian Claude, jika kamu menjadi pelanggan berbayar. Saya tidak mendapat apa pun jika kamu hanya memulai uji coba atau membatalkan sebelum berakhir."
+        ]
+      ],
+      "h_sources": "Sumber",
+      "src_terms": "Anthropic: Ketentuan Guest Pass (bahasa Inggris)",
+      "src_help": "Pusat Bantuan Claude: guest pass Claude Code, Cowork, dan Claude Design (bahasa Inggris)",
+      "checked_label": "Dicocokkan dengan halaman Anthropic pada",
+      "date_fmt": "12 Desember 2026",
+      "byline": "The Juno Desk · 3 menit baca",
+      "langs_label": "Baca dalam",
+      "home": "Beranda",
+      "crumb": "Guest pass Claude"
+    },
+    {
+      "code": "ja",
+      "hreflang": "ja",
+      "path": "/claude-guest-pass/ja/",
+      "label": "日本語",
+      "title": "ゲストパスでClaude Proを7日間無料で試す方法 — The Juno Desk",
+      "desc": "Claudeのゲストパス（Guest Pass）を使うと、新規ユーザーはClaude Code、Cowork、Claude Designを含むClaude Proを7日間無料で試せます。対象者、受け取り方、7日後の扱いをまとめました。",
+      "kicker": "無料トライアルガイド",
+      "h1": "ゲストパスでClaude Proを7日間無料で試す",
+      "lead": "Claudeのゲストパス（Guest Pass）は、Claudeに課金したことも無料トライアルを使ったこともない人に、Claude Proを7日間無料で提供します。登録時に支払い情報の入力が必要ですが、トライアル中は請求されません。7日目以降も使い続けると、事前に解約しない限り有料のProプランに切り替わります。下のリンクは私のアカウントのパスです。",
+      "disclosure": "開示：これは私個人のClaude紹介リンクです。あなたが有料プランに登録すると、私はAnthropicから特典を受け取る場合があります。The Juno DeskはAnthropicと提携しておらず、Anthropicの承認も受けていません。",
+      "cta": "7日間のゲストパスを受け取る",
+      "link_label": "ゲストパスのリンク：",
+      "cta_note": "パスの数には限りがあり、先着順です。リンクに残りがないと表示された場合は、すべて使われています。",
+      "h_get": "ゲストパスの内容",
+      "get": "Claude Proプランを7日間。Anthropicによると、Claude Code、Cowork、Claude Designが含まれ、セットアップの案内もあります。",
+      "h_who": "使える人",
+      "who": [
+        "Claude製品の有料サブスクリプションや無料トライアルを一度も利用したことがない人（Team・Enterprise経由を含む）。",
+        "1人1枚、1アカウント1枚まで。",
+        "パスは期限切れになったり、Anthropicにより取り消されたりすることがあります。"
+      ],
+      "h_steps": "受け取り方",
+      "steps": [
+        "このページのゲストパスのリンクを開きます。",
+        "Claudeにログインするか、アカウントを作成します。",
+        "Proのトライアルを始めて支払い情報を入力します。7日間は請求されません。",
+        "トライアル中にClaude、Claude Code、Cowork、Claude Designを使います。",
+        "Proを続けない場合は、トライアル終了前に解約します。"
+      ],
+      "h_after": "7日後はどうなる？",
+      "after": "解約しない限り、トライアルはその時点のAnthropicの標準価格で有料のClaude Proに切り替わります。トライアルのないプランを選ぶと標準価格を支払うことになり、パスも1枚消費されます。",
+      "h_faq": "よくある質問",
+      "faq": [
+        [
+          "Claudeのゲストパスは本当に無料ですか？",
+          "はい、7日間は無料で、トライアル中は請求されません。その後は、終了前に解約しない限り有料のClaude Proに切り替わります。"
+        ],
+        [
+          "Claude Proの無料トライアルにクレジットカードは必要ですか？",
+          "はい。トライアル中は請求されませんが、Anthropicは登録時に支払い情報の入力を求めます。"
+        ],
+        [
+          "以前Claude Proを使っていました。ゲストパスは使えますか？",
+          "使えません。ゲストパスは、Claude製品の有料サブスクリプションや無料トライアルを一度も利用したことがない人（Team・Enterprise経由を含む）が対象です。"
+        ],
+        [
+          "「パスが残っていない」と表示されたらどうすればいいですか？",
+          "紹介者ごとにパスの数は限られており、先着順で使われます。使い切るか期限が切れるとリンクは使えなくなります。Claude ProやMaxを使っている知り合いにリンクを頼んでみてください。"
+        ],
+        [
+          "これはAnthropicの公式ページですか？",
+          "いいえ。The Juno Deskのガイドで、私個人の紹介リンクを載せています。ルールはAnthropicのゲストパス規約とヘルプセンターに基づいており、下にリンクがあります。"
+        ],
+        [
+          "私が登録すると、あなたは何を受け取りますか？",
+          "あなたが有料登録すると、AnthropicからClaudeの利用クレジットなどの特典を受け取る場合があります。トライアルを始めただけ、または終了前に解約した場合は何も受け取りません。"
+        ]
+      ],
+      "h_sources": "出典",
+      "src_terms": "Anthropic：ゲストパス規約（英語）",
+      "src_help": "Claudeヘルプセンター：Claude Code、Cowork、Claude Designのゲストパス（英語）",
+      "checked_label": "Anthropicのページと照合した日：",
+      "date_fmt": "2026年12月12日",
+      "byline": "The Juno Desk · 3分で読めます",
+      "langs_label": "他の言語",
+      "home": "ホーム",
+      "crumb": "Claudeゲストパス"
+    },
+    {
+      "code": "ko",
+      "hreflang": "ko",
+      "path": "/claude-guest-pass/ko/",
+      "label": "한국어",
+      "title": "게스트 패스로 Claude Pro 7일 무료 체험하는 법 — The Juno Desk",
+      "desc": "Claude 게스트 패스(Guest Pass)로 신규 사용자는 Claude Code, Cowork, Claude Design이 포함된 Claude Pro를 7일 동안 무료로 체험할 수 있습니다. 대상, 받는 방법, 7일 후 어떻게 되는지 정리했습니다.",
+      "kicker": "무료 체험 가이드",
+      "h1": "게스트 패스로 Claude Pro 7일 무료 체험하기",
+      "lead": "Claude 게스트 패스(Guest Pass)는 Claude에 결제한 적도, 무료 체험을 해 본 적도 없는 사람에게 Claude Pro를 7일 동안 무료로 제공합니다. 가입할 때 결제 정보를 입력해야 하지만 체험 기간에는 요금이 청구되지 않습니다. 7일이 지나도 계속 사용하면 미리 해지하지 않는 한 유료 Pro 요금제로 전환됩니다. 아래 링크는 제 계정의 패스입니다.",
+      "disclosure": "공개: 이 링크는 제 개인 Claude 추천 링크입니다. 회원님이 유료 구독을 하면 제가 Anthropic으로부터 보상을 받을 수 있습니다. The Juno Desk는 Anthropic과 제휴 관계가 아니며 Anthropic의 보증을 받지 않았습니다.",
+      "cta": "7일 게스트 패스 받기",
+      "link_label": "게스트 패스 링크:",
+      "cta_note": "패스 수량은 한정되어 있으며 선착순입니다. 링크에 남은 패스가 없다고 나오면 모두 사용된 것입니다.",
+      "h_get": "게스트 패스에 포함된 것",
+      "get": "Claude Pro 요금제 7일. Anthropic에 따르면 Claude Code, Cowork, Claude Design이 포함되며 설치 안내도 제공됩니다.",
+      "h_who": "사용할 수 있는 사람",
+      "who": [
+        "Team이나 Enterprise를 통한 경우를 포함해, 어떤 Claude 제품도 유료 구독하거나 무료 체험한 적이 없는 사람.",
+        "1인당, 계정당 패스 1개.",
+        "패스는 만료되거나 Anthropic에 의해 회수될 수 있습니다."
+      ],
+      "h_steps": "받는 방법",
+      "steps": [
+        "이 페이지의 게스트 패스 링크를 엽니다.",
+        "Claude에 로그인하거나 계정을 만듭니다.",
+        "Pro 체험을 시작하고 결제 정보를 입력합니다. 7일 동안은 요금이 청구되지 않습니다.",
+        "체험 기간에 Claude, Claude Code, Cowork, Claude Design을 사용합니다.",
+        "Pro를 계속 쓰지 않으려면 체험이 끝나기 전에 해지합니다."
+      ],
+      "h_after": "7일 후에는 어떻게 되나요?",
+      "after": "체험이 끝나기 전에 해지하지 않으면, 그 시점의 Anthropic 표준 가격으로 유료 Claude Pro 구독으로 전환됩니다. 체험이 없는 요금제를 고르면 표준 가격을 내야 하고, 패스도 사용한 것으로 처리됩니다.",
+      "h_faq": "자주 묻는 질문",
+      "faq": [
+        [
+          "Claude 게스트 패스는 정말 무료인가요?",
+          "네, 7일 동안 무료이며 체험 기간에는 요금이 청구되지 않습니다. 이후에는 끝나기 전에 해지하지 않으면 유료 Claude Pro로 전환됩니다."
+        ],
+        [
+          "Claude Pro 무료 체험에 신용카드가 필요한가요?",
+          "네. 체험 기간에 요금은 청구되지 않지만, Anthropic은 가입할 때 결제 정보 입력을 요구합니다."
+        ],
+        [
+          "예전에 Claude Pro를 썼는데 게스트 패스를 쓸 수 있나요?",
+          "아니요. 게스트 패스는 Team이나 Enterprise를 통한 경우를 포함해 어떤 Claude 제품도 유료 구독하거나 무료 체험한 적이 없는 사람만 쓸 수 있습니다."
+        ],
+        [
+          "링크에 패스가 남아 있지 않다고 나오면 어떻게 하나요?",
+          "추천인마다 패스 수가 정해져 있고 선착순으로 사용됩니다. 모두 쓰였거나 만료되면 링크가 작동하지 않습니다. Claude Pro나 Max를 쓰는 지인에게 링크를 부탁해 보세요."
+        ],
+        [
+          "Anthropic 공식 페이지인가요?",
+          "아니요. The Juno Desk의 가이드이며 제 개인 추천 링크가 들어 있습니다. 규칙은 Anthropic의 게스트 패스 약관과 고객센터를 바탕으로 했고, 아래에 링크가 있습니다."
+        ],
+        [
+          "제가 구독하면 무엇을 받나요?",
+          "회원님이 유료 구독자가 되면 Anthropic이 저에게 Claude 사용 크레딧 같은 보상을 줄 수 있습니다. 체험만 시작하거나 끝나기 전에 해지하면 저는 아무것도 받지 않습니다."
+        ]
+      ],
+      "h_sources": "출처",
+      "src_terms": "Anthropic: 게스트 패스 약관(영어)",
+      "src_help": "Claude 고객센터: Claude Code, Cowork, Claude Design 게스트 패스(영어)",
+      "checked_label": "Anthropic 페이지와 대조한 날짜:",
+      "date_fmt": "2026년 12월 12일",
+      "byline": "The Juno Desk · 3분 읽기",
+      "langs_label": "다른 언어",
+      "home": "홈",
+      "crumb": "Claude 게스트 패스"
+    }
+  ]
+}
