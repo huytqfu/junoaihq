@@ -3,39 +3,47 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — The Juno Desk</title>
-<meta name="description" content="The Juno Desk is an editorial platform for non-technical office workers who want to understand AI without the hype.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css">
+<title>About | The Juno Desk</title>
+<meta name="description" content="The Juno Desk publishes practical AI guides for office workers who don't write code. How we test, how we source facts, and how affiliate links work.">
+<link rel="preload" href="/fonts/playfair-display-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261224">
   <link rel="canonical" href="https://junoaihq.com/about/">
-  <meta property="og:title" content="About — The Juno Desk">
-  <meta property="og:description" content="The Juno Desk is an editorial platform for non-technical office workers who want to understand AI without the hype.">
+  <meta property="og:title" content="About | The Juno Desk">
+  <meta property="og:description" content="The Juno Desk publishes practical AI guides for office workers who don't write code. How we test, how we source facts, and how affiliate links work.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://junoaihq.com/about/">
   <meta property="og:site_name" content="The Juno Desk">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://junoaihq.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Juno Desk: AI skills for people with real jobs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@junoaihq">
+  <meta name="twitter:title" content="About | The Juno Desk">
+  <meta name="twitter:description" content="The Juno Desk publishes practical AI guides for office workers who don't write code. How we test, how we source facts, and how affiliate links work.">
   <meta name="twitter:image" content="https://junoaihq.com/og-image.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="The Juno Desk" href="/feed.xml">
-  <meta name="twitter:site" content="@junoaihq">
-  <meta name="twitter:title" content="About — The Juno Desk">
-  <meta name="twitter:description" content="The Juno Desk is an editorial platform for non-technical office workers who want to understand AI without the hype.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "AboutPage",
       "@id": "https://junoaihq.com/about/#webpage",
       "url": "https://junoaihq.com/about/",
-      "name": "About — The Juno Desk",
-      "description": "The Juno Desk is an editorial platform for non-technical office workers who want to understand AI without the hype.",
+      "name": "About | The Juno Desk",
+      "description": "The Juno Desk publishes practical AI guides for office workers who don't write code. How we test, how we source facts, and how affiliate links work.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://junoaihq.com/#website"
+      },
       "breadcrumb": {
         "@id": "https://junoaihq.com/about/#breadcrumb"
       }
@@ -57,6 +65,39 @@
           "item": "https://junoaihq.com/about/"
         }
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://junoaihq.com/#website",
+      "url": "https://junoaihq.com/",
+      "name": "The Juno Desk",
+      "description": "Step-by-step AI guides for office workers who don't write code.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://junoaihq.com/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://junoaihq.com/#organization",
+      "name": "The Juno Desk",
+      "alternateName": "Juno AI",
+      "url": "https://junoaihq.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://junoaihq.com/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      },
+      "email": "admin@junoaihq.com",
+      "sameAs": [
+        "https://www.youtube.com/@junoaihq",
+        "https://www.tiktok.com/@junoaihq",
+        "https://x.com/junoaihq",
+        "https://www.instagram.com/junoaihq",
+        "https://www.threads.com/@junoaihq",
+        "https://www.facebook.com/junoaihq"
+      ]
     }
   ]
 }
@@ -72,7 +113,6 @@
   <nav>
     <a href="/">The Briefing</a>
     <a href="/desk-survival/">Desk Survival</a>
-    <a href="/hr-desk/">HR Desk</a>
     <a href="/about/" class="active">About</a>
   </nav>
 </header>
@@ -83,7 +123,9 @@
 
   <p class="lead">The Juno Desk is an editorial platform built for non-technical office workers who want to understand artificial intelligence without the hype. We translate industry jargon into practical, daily workflows. Our readers do not write code, but they do want to automate repetitive tasks, manage projects faster, and finish their work on time.</p>
 
-  <p>Our editorial standards are rigid. Every news story we publish is cross-verified against multiple independent outlets before it reaches your screen. We do not chase rumors or publish breathless speculation.</p>
+  <p>We publish guides, not news. The current set covers <a href="/desk-survival/chatgpt-google-sheets-free-account/">ChatGPT and Google Sheets</a>, <a href="/desk-survival/clean-excel-data-with-ai/">cleaning Excel data</a>, <a href="/desk-survival/emails-that-dont-sound-like-a-robot/">writing emails</a> and <a href="/desk-survival/survive-meetings-with-ai/">running meetings</a>.</p>
+
+  <p>When we test something, the guide says when and on what kind of account. Plan limits and menu steps link to the tool maker's own documentation. Each guide shows the date it was last updated. If you spot a mistake, email <a href="mailto:admin@junoaihq.com">admin@junoaihq.com</a>.</p>
 
   <p>Integrity drives our monetization. The Juno Desk uses affiliate links, which means we may earn a commission if you purchase a tool through our recommendation. However, we only recommend software and platforms that we actively use in our own daily operations. If a tool is clumsy, expensive, or unreliable, you will not find it here. We value your trust more than a payout.</p>
 

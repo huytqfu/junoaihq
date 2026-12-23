@@ -1,20 +1,20 @@
 # The Juno Desk
 
-> Verified AI news and practical tool guides for office workers who want to understand artificial intelligence without the hype.
+> Step-by-step AI guides for office workers who don't write code. Each guide covers one desk job (spreadsheets, email, meetings) and includes prompts or formulas to copy.
 
-## Core Pages
-- [Homepage](https://junoaihq.com/): AI briefing, news, and survival manual overview for non-technical office workers.
-- [About](https://junoaihq.com/about/): Our mission, editorial standards, and affiliate disclosure.
-- [Contact](https://junoaihq.com/contact/): Get in touch with us for partnerships, advertising, or general inquiries.
-- [Privacy Policy](https://junoaihq.com/privacy/): How we handle your information and respect your digital boundaries.
-- [Terms of Service](https://junoaihq.com/terms/): Terms governing your use of our site and resources.
+The Juno Desk publishes guides, not news. Guides show a last-updated date, and plan limits and menu steps link to the tool maker's documentation.
 
-## Desk Survival Guides
-- [Desk Survival Index](https://junoaihq.com/desk-survival/): Practical manual and frameworks to survive email, spreadsheet, and meeting chaos.
-- [Clean Messy Excel Data With AI](https://junoaihq.com/desk-survival/clean-excel-data-with-ai/): Step-by-step guide to normalizing spreadsheet formats and cleaning fuzzy duplicates with AI.
-- [Write Emails That Don't Sound Like a Robot](https://junoaihq.com/desk-survival/emails-that-dont-sound-like-a-robot/): The AI Editing SOP and Tone Blueprint framework to strip robotic gloss from work emails.
-- [Survive Meetings With AI](https://junoaihq.com/desk-survival/survive-meetings-with-ai/): Beginner-friendly workflow using Otter.ai/NotebookLM to extract decisions, action items, and parking lot points from transcripts.
+## Guides
+- [ChatGPT for Google Sheets on a free account](https://junoaihq.com/desk-survival/chatgpt-google-sheets-free-account/): OpenAI's official Sheets add-on and the plans its listing names, what a July 2026 install test on a free account found, why SUMIFS misses rows with trailing spaces, and a SUMPRODUCT with TRIM fix.
+- [Clean messy Excel data with AI](https://junoaihq.com/desk-survival/clean-excel-data-with-ai/): Prompts to standardize dates, phone numbers and names, and to build a mapping table for fuzzy duplicates, plus the XLOOKUP that applies it.
+- [Write emails that don't sound like a robot](https://junoaihq.com/desk-survival/emails-that-dont-sound-like-a-robot/): Words to ban, the four-part Tone Blueprint, and three prompts with before-and-after examples.
+- [Turn meeting transcripts into action items](https://junoaihq.com/desk-survival/survive-meetings-with-ai/): How to get a transcript in Zoom, Teams and Google Meet, a prompt that extracts decisions, owners and due dates, and NotebookLM for several meetings.
 
-## Free Prompt Workspace Packs
-- [Office Email Prompt Pack](https://junoaihq.com/email-prompt-pack/): Free mobile-optimized copy-paste templates for vacation requests, declining tasks, and following up on deadlines.
-- [Meeting Survival Pack](https://junoaihq.com/meeting-survival-pack/): Free copy-paste prompts optimized for ChatGPT, Claude, and Gemini to generate meeting minutes, action items, and pre-meeting talking points.
+## Free prompt packs
+- [Office Email Prompt Pack](https://junoaihq.com/email-prompt-pack/): 15 email prompts for ChatGPT, Claude and Gemini, three shown in full on the page.
+- [Meeting Survival Pack](https://junoaihq.com/meeting-survival-pack/): 10 meeting prompts for ChatGPT, Claude and Gemini, three shown in full on the page.
+
+## Optional
+- [All guides](https://junoaihq.com/desk-survival/)
+- [About](https://junoaihq.com/about/): How guides are tested and sourced, and the affiliate disclosure.
+- [Contact](https://junoaihq.com/contact/)

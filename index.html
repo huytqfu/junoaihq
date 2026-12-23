@@ -3,28 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Juno Desk — AI skills for people with real jobs</title>
-<meta name="description" content="Practical AI skills for office workers — real workflows that change your workday. No hype, no robots-will-kill-us panic. Just what to actually do.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<title>The Juno Desk: AI skills for people with real jobs</title>
+<meta name="description" content="Step-by-step AI guides for office workers who don't write code: fix spreadsheet totals, clean Excel data, write emails that sound like you, and run meetings.">
+<link rel="preload" href="/fonts/playfair-display-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=20261224">
   <link rel="canonical" href="https://junoaihq.com/">
-  <meta property="og:title" content="The Juno Desk — AI skills for people with real jobs">
-  <meta property="og:description" content="Practical AI skills for office workers — real workflows that change your workday. No hype, no robots-will-kill-us panic. Just what to actually do.">
+  <meta property="og:title" content="The Juno Desk: AI skills for people with real jobs">
+  <meta property="og:description" content="Step-by-step AI guides for office workers who don't write code: fix spreadsheet totals, clean Excel data, write emails that sound like you, and run meetings.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://junoaihq.com/">
   <meta property="og:site_name" content="The Juno Desk">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:locale" content="en_US">
   <meta property="og:image" content="https://junoaihq.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Juno Desk: AI skills for people with real jobs">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@junoaihq">
+  <meta name="twitter:title" content="The Juno Desk: AI skills for people with real jobs">
+  <meta name="twitter:description" content="Step-by-step AI guides for office workers who don't write code: fix spreadsheet totals, clean Excel data, write emails that sound like you, and run meetings.">
   <meta name="twitter:image" content="https://junoaihq.com/og-image.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="The Juno Desk" href="/feed.xml">
-  <meta name="twitter:site" content="@junoaihq">
-  <meta name="twitter:title" content="The Juno Desk — AI skills for people with real jobs">
-  <meta name="twitter:description" content="Practical AI skills for office workers — real workflows that change your workday. No hype, no robots-will-kill-us panic. Just what to actually do.">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <script type="application/ld+json">
 {
@@ -35,22 +39,32 @@
       "@id": "https://junoaihq.com/#website",
       "url": "https://junoaihq.com/",
       "name": "The Juno Desk",
+      "description": "Step-by-step AI guides for office workers who don't write code.",
+      "inLanguage": "en",
       "publisher": {
         "@id": "https://junoaihq.com/#organization"
       }
     },
     {
-      "@type": "NewsMediaOrganization",
+      "@type": "Organization",
       "@id": "https://junoaihq.com/#organization",
       "name": "The Juno Desk",
+      "alternateName": "Juno AI",
       "url": "https://junoaihq.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://junoaihq.com/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      },
+      "email": "admin@junoaihq.com",
       "sameAs": [
+        "https://www.youtube.com/@junoaihq",
         "https://www.tiktok.com/@junoaihq",
         "https://x.com/junoaihq",
         "https://www.instagram.com/junoaihq",
         "https://www.threads.com/@junoaihq",
-        "https://www.facebook.com/junoaihq",
-        "https://www.youtube.com/@junoaihq"
+        "https://www.facebook.com/junoaihq"
       ]
     }
   ]
@@ -68,12 +82,19 @@
   <nav>
     <a href="/" class="active">The Briefing</a>
     <a href="/desk-survival/">Desk Survival</a>
-    <a href="/hr-desk/">HR Desk</a>
     <a href="/about/">About</a>
   </nav>
 </header>
 
 <main class="wrap">
+
+  <p class="intro">The Juno Desk publishes step-by-step AI guides for office workers who don't write code. Each guide covers one desk job and gives you the exact prompt or formula to copy: fixing a spreadsheet total, cleaning Excel data, writing an email, or turning a meeting into action items.</p>
+
+  <article class="teaser">
+    <span class="kicker">Desk Survival</span>
+    <h2><a href="/desk-survival/chatgpt-google-sheets-free-account/">ChatGPT For Google Sheets: What A Free Account Actually Gets</a></h2>
+    <p class="dek">SUMIFS said 300. The right answer was 600. What the official add-on offers free accounts, and two free fixes that need no add-on at all.</p>
+  </article>
 
   <article class="teaser">
     <span class="kicker">Desk Survival</span>
@@ -84,7 +105,7 @@
   <article class="teaser">
     <span class="kicker">Desk Survival</span>
     <h2><a href="/desk-survival/emails-that-dont-sound-like-a-robot/">Write Emails That Don't Sound Like a Robot Wrote Them</a></h2>
-    <p class="dek">AI drafts your email in ten seconds. Making it sound like you takes a better prompt. Here is the frame, with before-and-after examples.</p>
+    <p class="dek">AI drafts your email in seconds. Making it sound like you takes a better prompt. Here is the frame, with before-and-after examples.</p>
   </article>
 
   <article class="teaser">
@@ -94,14 +115,15 @@
   </article>
 
   <div class="capture">
-    <h3>Get the full prompt pack.</h3>
-    <p>The exact prompts behind every guide — copy, paste, done. Instant access after signup. Free, zero spam.</p>
+    <p class="capture-title">Get both prompt packs.</p>
+    <p>25 copy-paste prompts: 15 for work emails, 10 for meetings. Free, with instant access after signup. Zero spam.</p>
     <form action="/api/subscribe" method="POST">
       <input type="hidden" name="source" value="homepage">
       <input type="text" name="website" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="email" name="email" placeholder="you@company.com" required>
-      <button type="submit">Get the pack</button>
+      <input type="email" name="email" placeholder="you@company.com" aria-label="Email address" autocomplete="email" required>
+      <button type="submit">Get the packs</button>
     </form>
+    <p class="capture-more">Look first: <a href="/email-prompt-pack/">preview the email prompts</a> or <a href="/meeting-survival-pack/">preview the meeting prompts</a>.</p>
   </div>
 
 </main>
